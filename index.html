@@ -321,6 +321,19 @@ body.ld *{animation-play-state:paused!important}
 </style>
 <style>@media(max-width:860px){.lk img{aspect-ratio:2/3;object-position:50% 0%!important}}</style>
 <style>.eg figcaption small{grid-column:2;font:500 11px var(--hd);letter-spacing:.1em;opacity:.75}</style>
+<style>
+@media(max-width:860px){
+ .eg{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 10px;overflow:visible;margin-inline:0;padding-inline:0}
+ .eg figure{grid-column:span 3}.eg figure:first-child{grid-column:span 4;grid-row:span 2}.eg figure:nth-child(2),.eg figure:nth-child(3){grid-column:span 2}.eg figure:nth-child(n+4) img{aspect-ratio:5/4;object-fit:contain}
+ .eg figure:first-child{display:flex;flex-direction:column}.eg figure:first-child img{aspect-ratio:auto;height:100%;object-fit:cover}
+ .eg figure:first-child .im{flex:1;min-height:0;position:relative}.eg figure:first-child .im img{position:absolute;inset:0;width:100%}
+ .eg figcaption{grid-template-columns:1.8em minmax(0,1fr);padding-top:6px;margin-top:6px;height:2.9em;box-sizing:content-box;align-content:start}
+ .eg figcaption b{font-size:10px;grid-row:auto}
+ .eg figcaption span{font-size:9.5px;letter-spacing:.08em;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .eg figcaption i{display:none}
+}
+@media(min-width:861px){.eg{max-width:1100px}}
+</style>
 <script>
 {
 const TL=new Set(["belt_ring","clear","bogoss","explosion","sheer","check_rb","wing","argyle","satin","cafe","beanie_red","beanie_rb","scarf_tartan","scarf_navy","scarf_olive","scarf_red","belt_burg","belt_black","redsock","sock_navy","sock_green","sock_olive","sock_lilac","tie","velvet","mohair","redknit","loafers","henley","fairisle","check_rc","overshirt"]);
